@@ -51,7 +51,7 @@
   ],
   "dependencies": {
     "base-64": "0.1.0",
-    "glob": "7.0.6"
+    "glob": "14.0.6"
   },
   "deprecated": false,
   "description": "A module provides upload, download, and files access API. Supports file stream read/write for process large files.",
